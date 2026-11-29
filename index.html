@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <!-- EDIT: the title that shows on the browser tab and in Google -->
+  <title>Smash &amp; Slice | Burgers and Pizza in Zagazig</title>
+  <meta name="description" content="Fresh burgers and wood-fired style pizza. See the menu, order online or book a table.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Alfa+Slab+One&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- ================= HEADER ================= -->
+<header class="site-header">
+  <div class="container header-row">
+    <!-- EDIT: restaurant name -->
+    <a class="logo" href="#top">Smash &amp; Slice</a>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#menu">Menu</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#book">Book a Table</a>
+      <a href="#contact">Find Us</a>
+      <a class="btn" href="#menu">Order Now</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+<!-- ================= HERO ================= -->
+<section class="hero">
+  <div class="container hero-grid">
+    <div>
+      <!-- EDIT: main headline and short text -->
+      <h1>Stacked high. Served hot.</h1>
+      <p>Fresh-ground beef burgers and hand-stretched pizza, made to order every day. Order for delivery or come sit with us.</p>
+      <a class="btn" href="#menu">See the Menu</a>
+      <a class="btn btn-outline" href="#book">Book a Table</a>
+    </div>
+    <!-- IMAGE: images/hero.jpg (a big, bright photo of your best burger) -->
+    <div class="photo hero-photo">
+      <img src="images/hero.jpg" alt="Double cheeseburger with fries" onerror="this.remove()">
+    </div>
+  </div>
+</section>
+
+<!-- ================= ABOUT ================= -->
+<section id="about" class="section">
+  <div class="container two-col">
+    <!-- IMAGE: images/about.jpg (your kitchen, chef or restaurant inside) -->
+    <div class="photo about-photo">
+      <img src="images/about.jpg" alt="Our kitchen" onerror="this.remove()">
+    </div>
+    <div>
+      <h2>Our Story</h2>
+      <p>We started with one grill and one rule: nothing frozen. Our beef is ground every morning, our dough rests for 18 hours, and our sauces are made in-house.</p>
+      <p>Whether you grab a quick lunch or stay for the evening, we want every plate to feel like it was made for you.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ================= MENU ================= -->
+<!-- HOW TO EDIT: each dish is one <article class="dish"> block.
+     Change the name, description, price (data-price) and image file.
+     To add a dish, copy a whole <article> block and paste it next to the others. -->
+<section id="menu" class="section section-tint">
+  <div class="container">
+    <h2>Our Menu</h2>
+    <p class="lead">Tap the + button to add an item, then send your order on WhatsApp.</p>
+
+    <h3 class="cat">Burgers</h3>
+    <div class="dish-grid">
+
+      <article class="dish">
+        <div class="photo"><img src="images/burger-classic.jpg" alt="Classic burger" loading="lazy" onerror="this.remove()"></div>
+        <div class="dish-body">
+          <h4>Classic Burger</h4>
+          <p>150g beef, cheddar, lettuce, tomato, house sauce.</p>
+          <div class="dish-foot"><span class="price">85 EGP</span>
+          <button class="add" data-name="Classic Burger" data-price="85" aria-label="Add Classic Burger">+</button></div>
+        </div>
+      </article>
+
+      <article class="dish">
+        <div class="photo"><img src="images/burger-double.jpg" alt="Double cheese burger" loading="lazy" onerror="this.remove()"></div>
+        <div class="dish-body">
+          <h4>Double Cheese</h4>
+          <p>Two beef patties, double cheese, pickles, smoky sauce.</p>
+          <div class="dish-foot"><span class="price">110 EGP</span>
+          <button class="add" data-name="Double Cheese" data-price="110" aria-label="Add Double Cheese">+</button></div>
+        </div>
+      </article>
+
+      <article class="dish">
+        <div class="photo"><img src="images/burger-mushroom.jpg" alt="Mushroom Swiss burger" loading="lazy" onerror="this.remove()"></div>
+        <div class="dish-body">
+          <h4>Mushroom Swiss</h4>
+          <p>Beef, sautéed mushrooms, Swiss cheese, garlic mayo.</p>
+          <div class="dish-foot"><span class="price">105 EGP</span>
+          <button class="add" data-name="Mushroom Swiss" data-price="105" aria-label="Add Mushroom Swiss">+</button></div>
+        </div>
+      </article>
+
+      <article class="dish">
+        <div class="photo"><img src="images/burger-chicken.jpg" alt="Crispy chicken burger" loading="lazy" onerror="this.remove()"></div>
+        <div class="dish-body">
+          <h4>Crispy Chicken</h4>
+          <p>Crunchy chicken breast, coleslaw, mayo, brioche bun.</p>
+          <div class="dish-foot"><span class="price">90 EGP</span>
+          <button class="add" data-name="Crispy Chicken" data-price="90" aria-label="Add Crispy Chicken">+</button></div>
+        </div>
+      </article>
+    </div>
+
+    <h3 class="cat">Pizza</h3>
+    <div class="dish-grid">
+
+      <article class="dish">
+        <div class="photo"><img src="images/pizza-margherita.jpg" alt="Margherita pizza" loading="lazy" onerror="this.remove()"></div>
+        <div class="dish-body">
+          <h4>Margherita</h4>
+          <p>Tomato sauce, fresh mozzarella, basil.</p>
+          <div class="dish-foot"><span class="price">95 EGP</span>
+          <button class="add" data-name="Margherita Pizza" data-price="95" aria-label="Add Margherita Pizza">+</button></div>
+        </div>
+      </article>
+
+      <article class="dish">
+        <div class="photo"><img src="images/pizza-pepperoni.jpg" alt="Pepperoni pizza" loading="lazy" onerror="this.remove()"></div>
+        <div class="dish-body">
+          <h4>Pepperoni</h4>
+          <p>Spicy pepperoni, mozzarella, chili oil.</p>
+          <div class="dish-foot"><span class="price">130 EGP</span>
+          <button class="add" data-name="Pepperoni Pizza" data-price="130" aria-label="Add Pepperoni Pizza">+</button></div>
+        </div>
+      </article>
+
+      <article class="dish">
+        <div class="photo"><img src="images/pizza-veggie.jpg" alt="Veggie pizza" loading="lazy" onerror="this.remove()"></div>
+        <div class="dish-body">
+          <h4>Garden Veggie</h4>
+          <p>Peppers, olives, mushrooms, sweet corn.</p>
+          <div class="dish-foot"><span class="price">105 EGP</span>
+          <button class="add" data-name="Garden Veggie Pizza" data-price="105" aria-label="Add Garden Veggie Pizza">+</button></div>
+        </div>
+      </article>
+
+      <article class="dish">
+        <div class="photo"><img src="images/pizza-bbq.jpg" alt="BBQ chicken pizza" loading="lazy" onerror="this.remove()"></div>
+        <div class="dish-body">
+          <h4>BBQ Chicken</h4>
+          <p>Grilled chicken, red onion, BBQ sauce, mozzarella.</p>
+          <div class="dish-foot"><span class="price">125 EGP</span>
+          <button class="add" data-name="BBQ Chicken Pizza" data-price="125" aria-label="Add BBQ Chicken Pizza">+</button></div>
+        </div>
+      </article>
+    </div>
+
+    <h3 class="cat">Sides &amp; Drinks</h3>
+    <!-- Sides and drinks have no photos, just rows -->
+    <div class="rows">
+      <div class="row"><span>French Fries<small>Crispy and seasoned</small></span><span class="price">35 EGP</span><button class="add" data-name="French Fries" data-price="35" aria-label="Add French Fries">+</button></div>
+      <div class="row"><span>Onion Rings<small>8 pieces with dip</small></span><span class="price">40 EGP</span><button class="add" data-name="Onion Rings" data-price="40" aria-label="Add Onion Rings">+</button></div>
+      <div class="row"><span>Lemon Mint<small>Fresh juice</small></span><span class="price">30 EGP</span><button class="add" data-name="Lemon Mint" data-price="30" aria-label="Add Lemon Mint">+</button></div>
+      <div class="row"><span>Milkshake<small>Vanilla or chocolate</small></span><span class="price">50 EGP</span><button class="add" data-name="Milkshake" data-price="50" aria-label="Add Milkshake">+</button></div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= GALLERY ================= -->
+<!-- IMAGES: images/gallery-1.jpg ... gallery-6.jpg -->
+<section id="gallery" class="section">
+  <div class="container">
+    <h2>Gallery</h2>
+    <div class="gallery">
+       <div class="photo"><img src="images/gallery-restaurant.jpg" alt="Smash & Slice restaurant scene"></div>
+  <div class="photo"><img src="images/gallery-family.jpg" alt="Guests enjoying meals together"></div>
+  <div class="photo"><img src="images/gallery-chef.jpg" alt="Kitchen preparation in action"></div>
+  <div class="photo"><img src="images/gallery-beef.jpg" alt="Savory beef dish"></div>
+  <div class="photo"><img src="images/gallery-pizza.jpg" alt="Freshly baked pizza"></div>
+  <div class="photo"><img src="images/gallery-interior.jpg" alt="Warm interior dining area"></div>    
+    </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= BOOK A TABLE ================= -->
+<section id="book" class="section section-dark">
+  <div class="container">
+    <h2>Book a Table</h2>
+    <p class="lead">Fill in the details and we will confirm on WhatsApp.</p>
+    <form id="bookForm">
+      <label>Full name<input name="name" required></label>
+      <label>Phone number<input name="phone" type="tel" required></label>
+      <label>Date<input name="date" type="date" required></label>
+      <label>Time<input name="time" type="time" required></label>
+      <label class="full">Number of guests<select name="guests"></select></label>
+      <button class="btn full" type="submit">Send Booking Request</button>
+    </form>
+  </div>
+</section>
+
+<!-- ================= CONTACT ================= -->
+<section id="contact" class="section section-yellow">
+  <div class="container two-col">
+    <div>
+      <h2>Find Us</h2>
+      <!-- EDIT: address, hours, phone -->
+    <p class="contact-line">
+  <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg>
+  <span>El Galaa Street, Zagazig, Sharqia</span>
+</p>
+<p class="contact-line">
+  <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm1 5v5.2l4.2 2.5-.8 1.3L11 13V7h2z"/></svg>
+  <span>Every day, 12 PM to 2 AM</span>
+</p>
+<p class="contact-line">
+  <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.6a1 1 0 0 1-.25 1z"/></svg>
+  <a href="tel:+201000000000">0100 000 0000</a>
+</p>
+      <p><a class="btn btn-red" id="waLink" target="_blank" rel="noopener">Chat on WhatsApp</a></p>
+    </div>
+    <!-- EDIT: replace "Zagazig,Egypt" in the link with your restaurant's address -->
+    <iframe title="Map" loading="lazy" src="https://www.google.com/maps?q=Zagazig,Egypt&amp;output=embed"></iframe>
+  </div>
+</section>
+
+</main>
+
+<footer class="site-footer">
+  <p>&copy; <span id="year"></span> Smash &amp; Slice. All rights reserved.</p>
+</footer>
+
+<!-- Order bar (shows after the first item is added) -->
+<div id="orderBar">
+  <div><strong id="orderCount"></strong> <span id="orderList"></span></div>
+  <div><strong id="orderTotal"></strong> <button class="btn" id="sendOrder">Send Order</button></div>
+</div>
+<link rel="stylesheet" href="style.css">
+<script src="js/main.js"></script>
+</body>
+</html>

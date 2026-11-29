@@ -1,0 +1,219 @@
+/* ==========================================================
+   COLORS & FONTS: change them here and the whole site updates
+   ========================================================== */
+:root {
+  --dark: #2a1710;      /* dark brown: header, footer, text */
+  --red: #a8321f;       /* brick red: hero, accents */
+  --yellow: #f0b429;    /* mustard: buttons, highlights */
+  --light: #fffaf0;     /* page background */
+  --tint: #f6ead2;      /* menu section background */
+  --line: #e6d6b8;      /* borders and empty photo boxes */
+  --radius: 10px;
+
+  --font-title: "Alfa Slab One", Georgia, serif;
+  --font-body: "Nunito", Arial, sans-serif;
+}
+
+/* ================= BASICS ================= */
+* { box-sizing: border-box; margin: 0; }
+html { scroll-behavior: smooth; scroll-padding-top: 70px; }
+body {
+  font-family: var(--font-body);
+  color: var(--dark);
+  background: var(--light);
+  line-height: 1.7;
+  padding-bottom: 70px;
+}
+a { color: inherit; }
+h1, h2, h3, h4 { font-family: var(--font-title); font-weight: 400; line-height: 1.2; }
+h2 { font-size: 2.3rem; margin-bottom: 8px; }
+p { margin-bottom: 12px; }
+:focus-visible { outline: 3px solid var(--yellow); outline-offset: 2px; }
+
+.container { max-width: 1080px; margin: auto; padding: 0 20px; }
+.section { padding: 64px 0; }
+.section-tint { background: var(--tint); }
+.section-dark { background: var(--dark); color: var(--light); }
+.section-yellow { background: var(--yellow); }
+.lead { margin-bottom: 24px; opacity: .8; }
+.two-col { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; align-items: center; }
+
+/* ================= BUTTONS ================= */
+.btn {
+  display: inline-block; border: 0; cursor: pointer; text-decoration: none;
+  background: var(--yellow); color: var(--dark);
+  padding: 10px 22px; border-radius: var(--radius);
+  font: 700 1rem var(--font-body);
+}
+.btn-outline { background: transparent; color: var(--light); box-shadow: inset 0 0 0 2px var(--light); margin-left: 8px; }
+.btn-red { background: var(--red); color: #fff; }
+
+/* ================= PHOTOS =================
+   Every photo sits in a ".photo" box.
+   If an image file is missing, you just see a tan box. */
+.photo { background: var(--line); border-radius: var(--radius); overflow: hidden; position: relative; }
+.photo img { width: 100%; height: 100%; object-fit: cover; display: block; }
+
+/* ================= HEADER ================= */
+.site-header { position: sticky; top: 0; z-index: 20; background: var(--dark); color: var(--light); }
+.header-row { display: flex; align-items: center; justify-content: space-between; height: 62px; }
+.logo { font-family: var(--font-title); font-size: 1.5rem; color: var(--yellow); text-decoration: none; }
+.site-header nav a { margin-left: 22px; text-decoration: none; font-weight: 700; }
+.site-header nav a:hover { color: var(--yellow); }
+.site-header nav .btn { color: var(--dark); padding: 6px 16px; }
+.site-header nav .btn:hover { color: var(--dark); }
+
+/* ================= HERO ================= */
+.hero { background: var(--red); color: var(--light); padding: 60px 0 70px; }
+.hero-grid { display: grid; grid-template-columns: 1.1fr 1fr; gap: 40px; align-items: center; }
+.hero h1 { font-size: clamp(2.8rem, 7vw, 5rem); color: var(--yellow); margin-bottom: 14px; }
+.hero p { font-size: 1.15rem; max-width: 30em; margin-bottom: 24px; }
+.hero-photo { aspect-ratio: 4 / 3; border: 4px solid var(--light); transform: rotate(2deg); box-shadow: 10px 10px 0 var(--dark); }
+.about-photo { aspect-ratio: 4 / 3; }
+
+/* ================= MENU ================= */
+.cat { font-size: 1.7rem; margin: 36px 0 16px; color: var(--red); }
+.dish-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 18px; }
+.dish { background: var(--light); border-radius: var(--radius); overflow: hidden; border: 1px solid var(--line); display: flex; flex-direction: column; }
+.dish .photo { border-radius: 0; aspect-ratio: 4 / 3; }
+.dish-body { padding: 14px; display: flex; flex-direction: column; flex: 1; }
+.dish h4 { font-size: 1.2rem; }
+.dish p { font-size: .92rem; opacity: .8; flex: 1; margin: 4px 0 10px; }
+.dish-foot { display: flex; align-items: center; justify-content: space-between; }
+.price { font-weight: 700; color: var(--red); }
+.add {
+  width: 38px; height: 38px; border-radius: 50%; border: 0; cursor: pointer;
+  background: var(--yellow); color: var(--dark); font-size: 1.4rem; font-weight: 700;
+}
+.rows { display: grid; grid-template-columns: 1fr 1fr; column-gap: 40px; }
+.row { display: flex; align-items: center; gap: 14px; padding: 12px 0; border-bottom: 1px solid var(--line); }
+.row > span:first-child { flex: 1; font-weight: 700; }
+.row small { display: block; font-weight: 400; opacity: .7; }
+
+/* ================= GALLERY ================= */
+.gallery { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin-top: 20px; }
+.gallery .photo { aspect-ratio: 1; }
+
+/* ================= BOOKING FORM ================= */
+form { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; max-width: 640px; }
+label { display: grid; gap: 4px; font-weight: 700; }
+input, select { font: inherit; padding: 10px 12px; border: 0; border-radius: var(--radius); background: var(--light); color: var(--dark); }
+form .full { grid-column: 1 / -1; }
+
+/* ================= CONTACT & FOOTER ================= */
+.section-yellow iframe { width: 100%; height: 300px; border: 0; border-radius: var(--radius); }
+.site-footer { background: var(--dark); color: #cdb9a6; text-align: center; padding: 20px; font-size: .9rem; }
+.site-footer p { margin: 0; }
+
+/* ================= ORDER BAR ================= */
+#orderBar {
+  position: fixed; left: 0; right: 0; bottom: 0; z-index: 30;
+  background: var(--red); color: #fff; padding: 12px 20px;
+  display: none; align-items: center; justify-content: space-between; gap: 12px;
+}
+#orderBar.show { display: flex; }
+#orderList { font-size: .9rem; }
+
+/* ================= PHONES & TABLETS ================= */
+@media (max-width: 900px) {
+  .dish-grid { grid-template-columns: 1fr 1fr; }
+}
+@media (max-width: 700px) {
+  .site-header nav a:not(.btn) { display: none; }
+  .hero-grid, .two-col, .rows, form { grid-template-columns: 1fr; }
+  .hero-photo { transform: none; }
+  .gallery { grid-template-columns: 1fr 1fr; }
+  #orderList { display: none; }
+}
+/* ==========================================================
+   BUTTON ANIMATIONS
+   ========================================================== */
+.btn {
+  transition: background-color .25s, color .25s, box-shadow .25s, transform .25s;
+}
+
+/* "See the Menu": turns cream with red text and lifts up */
+.btn:hover {
+  background: var(--light);
+  color: var(--red);
+  transform: translateY(-4px);
+  box-shadow: 0 8px 0 rgba(0, 0, 0, .25);
+}
+
+/* "Book a Table": fills with mustard and lifts up */
+.btn-outline:hover {
+  background: var(--yellow);
+  color: var(--dark);
+  box-shadow: inset 0 0 0 2px var(--yellow), 0 8px 0 rgba(0, 0, 0, .25);
+}
+
+/* WhatsApp button */
+.btn-red:hover {
+  background: var(--dark);
+  color: var(--yellow);
+}
+
+/* Press effect on click or tap */
+.btn:active {
+  transform: translateY(0);
+  box-shadow: none;
+}
+
+/* "Order Now" in the header: a soft pulse every few seconds, not constant shaking */
+.site-header nav .btn {
+  animation: pulse 2.8s ease-in-out infinite;
+}
+.site-header nav .btn:hover {
+  animation: none;
+  background: var(--light);
+  color: var(--red);
+}
+@keyframes pulse {
+  0%, 60%, 100% { transform: scale(1);    box-shadow: 0 0 0 0 rgba(240, 180, 41, 0); }
+  30%           { transform: scale(1.07); box-shadow: 0 0 0 8px rgba(240, 180, 41, .25); }
+}
+
+/* ==========================================================
+   CONTACT ICONS
+   ========================================================== */
+.contact-line {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 14px;
+}
+.icon {
+  width: 36px;
+  height: 36px;
+  padding: 8px;
+  flex: none;
+  border-radius: 50%;
+  background: var(--dark);
+  color: var(--yellow);
+}
+
+/* ==========================================================
+   EXTRA POLISH
+   ========================================================== */
+.site-header { box-shadow: 0 2px 12px rgba(0, 0, 0, .25); }
+
+.dish { transition: transform .25s, box-shadow .25s; }
+.dish:hover { transform: translateY(-6px); box-shadow: 0 12px 24px rgba(42, 23, 16, .18); }
+.dish .photo img { transition: transform .4s; }
+.dish:hover .photo img { transform: scale(1.06); }
+
+.gallery .photo img { transition: transform .4s; }
+.gallery .photo:hover img { transform: scale(1.06); }
+
+.add { transition: transform .2s, background-color .2s; }
+.add:hover { transform: scale(1.12); background: var(--red); color: #fff; }
+
+/* Turn off animations for people who prefer less motion */
+@media (prefers-reduced-motion: reduce) {
+  .site-header nav .btn { animation: none; }
+  .btn, .dish, .add, .photo img { transition: none; }
+}
+@media (max-width: 460px) {
+  .dish-grid { grid-template-columns: 1fr; }
+}
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
